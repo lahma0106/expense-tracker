@@ -1,0 +1,6 @@
+.venv/
+.idea/
+__pycache__/
+market.txt
+lesson1.py
+lesson2.py
